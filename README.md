@@ -81,19 +81,19 @@ Meta is queried only for accounts still unresolved after group and eo.wikipedia 
 
 ### Celo
 
-`eo_userlists.py` generas **ĉiamtempan** wikitabelon de la 300 eo.wikipedia-kontoj kun la plej multaj totalaj redaktoj, inkluzive de kontoj markitaj kiel robotoj. Ĝi skribas lokan dosieron; ĝi nek publikigas la tabelon en vikio nek sendas avizojn.
+`eo_userlists.py` generas wikitabelon de la 300 eo.wikipedia-kontoj **de ĉiam** kun la plej multaj totalaj redaktoj, inkluzive de kontoj markitaj kiel robotoj. Ĝi skribas lokan dosieron; ĝi **ne** publikigas la tabelon en vikio.
 
-La skripto bezonas Python 3.8 aŭ pli novan, uzas nur la norman bibliotekon de Python kaj bezonas retaliron al Wikimedia kaj XTools.
+La skripto bezonas Python 3.8 aŭ pli novan version. Ĝi uzas nur la norman bibliotekon de Python kaj bezonas retaliron al Wikimedia kaj XTools.
 
 ### Uzado
 
-Rulu la skripton el tiu ĉi dosierujo:
+Rulu la skripton el tiu ĉi dosierujo kun via uzantonomo kiel parametro:
 
 ```bash
 python3 eo_userlists.py --username YOUR_USERNAME
 ```
 
-Anstataŭigu `YOUR_USERNAME` per via propra Vikimedia uzantonomo. La parametro estas deviga ĉe ĉiu rulo, ankaŭ kiam oni nur reuzas kompletan konservstaton. Ĝi estas uzata nur en la kontakta kampo de la HTTP-`User-Agent` kaj **ne** estas konservata en la konservdosiero.
+Anstataŭigu `YOUR_USERNAME` per via propra Vikimedia uzantonomo. La parametro estas deviga ĉe ĉiu rulo. Ĝi estas uzata nur en la kontakta kampo de la HTTP-`User-Agent` kaj **ne** estas konservata en dosiero.
 
 Por refreŝigi ambaŭ eo.wikipedia-robotkategoriojn antaŭ la tabelgenerado:
 
@@ -122,7 +122,7 @@ python3 eo_userlists.py --username YOUR_USERNAME --refresh-bot-categories
 | `kreitaj artikoloj` | Ĉiamtempa nombro de kreitaj artikoloj; valida nulo estas `0`, dum mankanta valoro estas `x`. |
 | `redaktoj` | Totala redaktonombro. |
 
-La rangigo laŭ kreitaj artikoloj ordigas malkreske laŭ kreitaj artikoloj, poste laŭ totalaj redaktoj, poste laŭ `name.casefold()` kaj fine laŭ la originala uzantonomo. Mankantaj valoroj ordiĝas sub nulo. La tabelo ne havas kolumnon pri “redaktoj ekde 2017”.
+La rangigo laŭ kreitaj artikoloj ordigas malkreske laŭ kreitaj artikoloj, poste laŭ totalaj redaktoj, poste laŭ `name.casefold()` kaj fine laŭ la originala uzantonomo. Mankantaj valoroj ordiĝas sub nulo. 
 
 La anstataŭaĵo estas `x`, ne em-streko, do ĝi ordiĝas post nombraj valoroj. En `# (sen robotoj)`, `x` signifas roboton; en `kreitaj artikoloj`, ĝi signifas mankantan ĝustan XTools-valoron.
 
