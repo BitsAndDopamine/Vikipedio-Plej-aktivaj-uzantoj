@@ -6,7 +6,7 @@ This documentation is available in [English](#english) and [Esperanto](#esperant
 
 ### Celo
 
-`eo_userlists.py` generas wikitabelon de la 300 eo.wikipedia-kontoj **de ĉiam** kun la plej multaj totalaj redaktoj, inkluzive de kontoj markitaj kiel robotoj. Ĝi skribas lokan dosieron; ĝi **ne** publikigas la tabelon en vikio.
+`eo_userlists.py` generas vikitabelon de la 300 eo.wikipedia-kontoj **de ĉiam** kun la plej multaj totalaj redaktoj, inkluzive de kontoj markitaj kiel robotoj. Ĝi skribas lokan dosieron; ĝi **ne** publikigas la tabelon en vikio.
 
 La skripto bezonas Python 3.8 aŭ pli novan version. Ĝi uzas nur la norman bibliotekon de Python kaj bezonas retaliron al Wikimedia kaj XTools.
 
