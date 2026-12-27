@@ -1,0 +1,611 @@
+<!-- Gxenita la 2026-12-27 per eo_userlists.py -->
+
+== 300 uzantoj kun plej multaj redaktoj ==
+{| class="wikitable sortable"
+|-
+! # !! # (sen robotoj) !! # (laŭ kreitaj artikoloj) !! Uzanto !! Roboto !! kreitaj artikoloj !! redaktoj
+|-
+| 1 || x || 178 || [[Uzanto:LiMrBot|LiMrBot]] || jes || 0 || 705766
+|-
+| 2 || 1 || 2 || [[Uzanto:ThomasPusch|ThomasPusch]] || ne || 34012 || 498279
+|-
+| 3 || 2 || 8 || [[Uzanto:Sj1mor|Sj1mor]] || ne || 12998 || 349059
+|-
+| 4 || 3 || 4 || [[Uzanto:Kani|Kani]] || ne || 31698 || 332937
+|-
+| 5 || x || 179 || [[Uzanto:EmausBot|EmausBot]] || jes || 0 || 291540
+|-
+| 6 || x || 180 || [[Uzanto:Luckas-bot|Luckas-bot]] || jes || 0 || 206672
+|-
+| 7 || x || 1 || [[Uzanto:Maksim-bot|Maksim-bot]] || jes || 35023 || 201405
+|-
+| 8 || 4 || 6 || [[Uzanto:Dominik|Dominik]] || ne || 21517 || 197537
+|-
+| 9 || x || 181 || [[Uzanto:Addbot|Addbot]] || jes || 0 || 193405
+|-
+| 10 || x || 182 || [[Uzanto:TXiKiBoT|TXiKiBoT]] || jes || 0 || 187896
+|-
+| 11 || 5 || 54 || [[Uzanto:RG72|RG72]] || ne || 555 || 169088
+|-
+| 12 || x || 183 || [[Uzanto:SieBot|SieBot]] || jes || 0 || 168505
+|-
+| 13 || x || 184 || [[Uzanto:InternetArchiveBot|InternetArchiveBot]] || jes || 0 || 167074
+|-
+| 14 || x || 185 || [[Uzanto:MerlIwBot|MerlIwBot]] || jes || 0 || 158900
+|-
+| 15 || 6 || 7 || [[Uzanto:Petr Tomasovsky|Petr Tomasovsky]] || ne || 15330 || 157398
+|-
+| 16 || 7 || 5 || [[Uzanto:Crosstor|Crosstor]] || ne || 30437 || 155792
+|-
+| 17 || x || 186 || [[Uzanto:Xqbot|Xqbot]] || jes || 0 || 154315
+|-
+| 18 || x || 187 || [[Uzanto:VolkovBot|VolkovBot]] || jes || 0 || 126079
+|-
+| 19 || 8 || 16 || [[Uzanto:DidiWeidmann|DidiWeidmann]] || ne || 4079 || 125777
+|-
+| 20 || x || 188 || [[Uzanto:KuBOT|KuBOT]] || jes || 0 || 112941
+|-
+| 21 || x || 189 || [[Uzanto:Escarbot|Escarbot]] || jes || 0 || 103921
+|-
+| 22 || x || 190 || [[Uzanto:Thijs!bot|Thijs!bot]] || jes || 0 || 101900
+|-
+| 23 || x || 191 || [[Uzanto:ArthurBot|ArthurBot]] || jes || 0 || 99657
+|-
+| 24 || 9 || 9 || [[Uzanto:Zetey|Zetey]] || ne || 10120 || 97116
+|-
+| 25 || 10 || 104 || [[Uzanto:Tlustulimu|Tlustulimu]] || ne || 182 || 95211
+|-
+| 26 || 11 || 3 || [[Uzanto:Jean-François Clet|Jean-François Clet]] || ne || 33036 || 94455
+|-
+| 27 || 12 || 11 || [[Uzanto:Claudio Pistilli|Claudio Pistilli]] || ne || 7989 || 93026
+|-
+| 28 || 13 || 148 || [[Uzanto:LiMr|LiMr]] || ne || 65 || 83432
+|-
+| 29 || x || 192 || [[Uzanto:ZéroBot|ZéroBot]] || jes || 0 || 81570
+|-
+| 30 || x || 193 || [[Uzanto:JAnDbot|JAnDbot]] || jes || 0 || 79127
+|-
+| 31 || 14 || 43 || [[Uzanto:Yekrats|Yekrats]] || ne || 901 || 70001
+|-
+| 32 || x || 194 || [[Uzanto:Robin Bot|Robin Bot]] || jes || 0 || 69207
+|-
+| 33 || x || 195 || [[Uzanto:YurikBot|YurikBot]] || jes || 0 || 67984
+|-
+| 34 || x || 196 || [[Uzanto:Melancholie|Melancholie]] || jes || 0 || 67282
+|-
+| 35 || 15 || 31 || [[Uzanto:Sliwinski|Sliwinski]] || ne || 1593 || 66422
+|-
+| 36 || 16 || 13 || [[Uzanto:Giorno2|Giorno2]] || ne || 5913 || 66128
+|-
+| 37 || x || 197 || [[Uzanto:Taylorbot|Taylorbot]] || jes || 0 || 59823
+|-
+| 38 || 17 || 53 || [[Uzanto:Moldur|Moldur]] || ne || 577 || 59520
+|-
+| 39 || 18 || 21 || [[Uzanto:Roberto|Roberto]] || ne || 2896 || 52466
+|-
+| 40 || 19 || 130 || [[Uzanto:Stefangrotz|Stefangrotz]] || ne || 106 || 49401
+|-
+| 41 || 20 || 20 || [[Uzanto:Verdulo|Verdulo]] || ne || 2940 || 48400
+|-
+| 42 || 21 || 12 || [[Uzanto:Narvalo|Narvalo]] || ne || 6702 || 46933
+|-
+| 43 || 22 || 36 || [[Uzanto:Forstbirdo|Forstbirdo]] || ne || 1157 || 43562
+|-
+| 44 || 23 || 52 || [[Uzanto:ArnoLagrange|ArnoLagrange]] || ne || 632 || 39961
+|-
+| 45 || x || 198 || [[Uzanto:WikitanvirBot|WikitanvirBot]] || jes || 0 || 39726
+|-
+| 46 || 24 || 22 || [[Uzanto:Maksim|Maksim]] || ne || 2858 || 34175
+|-
+| 47 || x || 199 || [[Uzanto:Alexbot|Alexbot]] || jes || 0 || 34035
+|-
+| 48 || 25 || 34 || [[Uzanto:Pino~eowiki|Pino~eowiki]] || ne || 1272 || 33167
+|-
+| 49 || x || 200 || [[Uzanto:YFdyh-bot|YFdyh-bot]] || jes || 0 || 32647
+|-
+| 50 || x || 201 || [[Uzanto:BotMultichill|BotMultichill]] || jes || 0 || 32195
+|-
+| 51 || 26 || 202 || [[Uzanto:Loveless|Loveless]] || ne || 0 || 30984
+|-
+| 52 || 27 || 15 || [[Uzanto:Thomas Guibal|Thomas Guibal]] || ne || 5013 || 29898
+|-
+| 53 || x || 203 || [[Uzanto:Rei-bot|Rei-bot]] || jes || 0 || 29542
+|-
+| 54 || x || 204 || [[Uzanto:CommonsDelinker|CommonsDelinker]] || jes || 0 || 28927
+|-
+| 55 || x || 205 || [[Uzanto:FlaBot|FlaBot]] || jes || 0 || 27654
+|-
+| 56 || 28 || 14 || [[Uzanto:AndyHM|AndyHM]] || ne || 5385 || 27339
+|-
+| 57 || x || 206 || [[Uzanto:AlleborgoBot|AlleborgoBot]] || jes || 0 || 26464
+|-
+| 58 || 29 || 19 || [[Uzanto:Longharulo|Longharulo]] || ne || 3171 || 25926
+|-
+| 59 || x || 207 || [[Uzanto:RedBot|RedBot]] || jes || 0 || 25234
+|-
+| 60 || x || 208 || [[Uzanto:MastiBot|MastiBot]] || jes || 0 || 24620
+|-
+| 61 || x || 209 || [[Uzanto:PinoBot|PinoBot]] || jes || 0 || 24412
+|-
+| 62 || 30 || 28 || [[Uzanto:Alifono|Alifono]] || ne || 1695 || 24137
+|-
+| 63 || x || 210 || [[Uzanto:CasteloBot|CasteloBot]] || jes || 0 || 23721
+|-
+| 64 || x || 211 || [[Uzanto:OchilovBot|OchilovBot]] || jes || 0 || 23504
+|-
+| 65 || x || 212 || [[Uzanto:MalafayaBot|MalafayaBot]] || jes || 0 || 21808
+|-
+| 66 || x || 213 || [[Uzanto:Eskimbot|Eskimbot]] || jes || 0 || 21386
+|-
+| 67 || 31 || 144 || [[Uzanto:Kozyra|Kozyra]] || ne || 72 || 21062
+|-
+| 68 || x || 214 || [[Uzanto:Idioma-bot|Idioma-bot]] || jes || 0 || 20546
+|-
+| 69 || x || 174 || [[Uzanto:Gpvosbot|Gpvosbot]] || jes || 1 || 20065
+|-
+| 70 || 32 || 26 || [[Uzanto:Aidas|Aidas]] || ne || 1819 || 19140
+|-
+| 71 || 33 || 90 || [[Uzanto:DidCORN|DidCORN]] || ne || 271 || 18425
+|-
+| 72 || x || 215 || [[Uzanto:MystBot|MystBot]] || jes || 0 || 17316
+|-
+| 73 || 34 || 78 || [[Uzanto:Robert Weemeyer|Robert Weemeyer]] || ne || 327 || 16936
+|-
+| 74 || x || 216 || [[Uzanto:Makecat-bot|Makecat-bot]] || jes || 0 || 16369
+|-
+| 75 || 35 || 17 || [[Uzanto:Miroslav MALOVEC|Miroslav MALOVEC]] || ne || 4032 || 16163
+|-
+| 76 || 36 || 169 || [[Uzanto:Pejno Simono|Pejno Simono]] || ne || 9 || 16138
+|-
+| 77 || x || 217 || [[Uzanto:Ptbotgourou|Ptbotgourou]] || jes || 0 || 16076
+|-
+| 78 || x || 218 || [[Uzanto:TobeBot|TobeBot]] || jes || 0 || 15968
+|-
+| 79 || 37 || 167 || [[Uzanto:Filozofo|Filozofo]] || ne || 11 || 15747
+|-
+| 80 || x || 219 || [[Uzanto:LaaknorBot|LaaknorBot]] || jes || 0 || 15515
+|-
+| 81 || 38 || 220 || [[Uzanto:GrouchoBot|GrouchoBot]] || ne || 0 || 15276
+|-
+| 82 || x || 221 || [[Uzanto:DragonBot|DragonBot]] || jes || 0 || 15123
+|-
+| 83 || 39 || 131 || [[Uzanto:KuboF Hromoslav|KuboF Hromoslav]] || ne || 104 || 14887
+|-
+| 84 || x || 222 || [[Uzanto:Nablabot|Nablabot]] || jes || 0 || 14691
+|-
+| 85 || 40 || 97 || [[Uzanto:Fimako|Fimako]] || ne || 222 || 14677
+|-
+| 86 || 41 || 68 || [[Uzanto:Robin van der Vliet|Robin van der Vliet]] || ne || 426 || 14022
+|-
+| 87 || x || 223 || [[Uzanto:LucienBOT|LucienBOT]] || jes || 0 || 13943
+|-
+| 88 || x || 224 || [[Uzanto:ChuispastonBot|ChuispastonBot]] || jes || 0 || 13817
+|-
+| 89 || 42 || 110 || [[Uzanto:Iketsi|Iketsi]] || ne || 151 || 13674
+|-
+| 90 || x || 225 || [[Uzanto:KamikazeBot|KamikazeBot]] || jes || 0 || 13669
+|-
+| 91 || 43 || 24 || [[Uzanto:Lvh|Lvh]] || ne || 2006 || 13554
+|-
+| 92 || 44 || 146 || [[Uzanto:Piet-c|Piet-c]] || ne || 69 || 13517
+|-
+| 93 || x || 226 || [[Uzanto:Synthebot|Synthebot]] || jes || 0 || 13478
+|-
+| 94 || x || 227 || [[Uzanto:FoxBot|FoxBot]] || jes || 0 || 13398
+|-
+| 95 || x || 228 || [[Uzanto:Amirobot|Amirobot]] || jes || 0 || 13035
+|-
+| 96 || x || 229 || [[Uzanto:SilvonenBot|SilvonenBot]] || jes || 0 || 12989
+|-
+| 97 || 45 || 155 || [[Uzanto:Taylor 49|Taylor 49]] || ne || 40 || 12895
+|-
+| 98 || 46 || 50 || [[Uzanto:Dima41|Dima41]] || ne || 689 || 12274
+|-
+| 99 || 47 || 27 || [[Uzanto:Seminario|Seminario]] || ne || 1708 || 12136
+|-
+| 100 || 48 || 95 || [[Uzanto:Marcos|Marcos]] || ne || 235 || 11828
+|-
+| 101 || 49 || 114 || [[Uzanto:PaulP|PaulP]] || ne || 148 || 11808
+|-
+| 102 || 50 || 117 || [[Uzanto:Airon90|Airon90]] || ne || 142 || 11749
+|-
+| 103 || 51 || 88 || [[Uzanto:Ceancata|Ceancata]] || ne || 275 || 11705
+|-
+| 104 || x || 230 || [[Uzanto:TjBot|TjBot]] || jes || 0 || 11426
+|-
+| 105 || x || 231 || [[Uzanto:Ripchip Bot|Ripchip Bot]] || jes || 0 || 11323
+|-
+| 106 || 52 || 40 || [[Uzanto:Bschwaiger|Bschwaiger]] || ne || 971 || 10960
+|-
+| 107 || 53 || 138 || [[Uzanto:NicoRay|NicoRay]] || ne || 86 || 10798
+|-
+| 108 || 54 || 170 || [[Uzanto:Rikardeto|Rikardeto]] || ne || 8 || 10797
+|-
+| 109 || 55 || 134 || [[Uzanto:Lingveno|Lingveno]] || ne || 98 || 10723
+|-
+| 110 || 56 || 10 || [[Uzanto:Atsuinatsu|Atsuinatsu]] || ne || 8711 || 10699
+|-
+| 111 || 57 || 42 || [[Uzanto:Renardo la vulpo|Renardo la vulpo]] || ne || 912 || 10537
+|-
+| 112 || 58 || 55 || [[Uzanto:Montanesko|Montanesko]] || ne || 555 || 10523
+|-
+| 113 || x || 232 || [[Uzanto:JackieBot|JackieBot]] || jes || 0 || 10514
+|-
+| 114 || 59 || 39 || [[Uzanto:Xian|Xian]] || ne || 972 || 10464
+|-
+| 115 || x || 233 || [[Uzanto:PixelBot|PixelBot]] || jes || 0 || 10335
+|-
+| 116 || 60 || 41 || [[Uzanto:Castelobranco|Castelobranco]] || ne || 930 || 10290
+|-
+| 117 || 61 || 159 || [[Uzanto:VladimirPF|VladimirPF]] || ne || 30 || 9914
+|-
+| 118 || x || 234 || [[Uzanto:D'ohBot|D'ohBot]] || jes || 0 || 9792
+|-
+| 119 || x || 235 || [[Uzanto:Alecs.bot|Alecs.bot]] || jes || 0 || 9734
+|-
+| 120 || 62 || 89 || [[Uzanto:Ĉiuĵaŭde|Ĉiuĵaŭde]] || ne || 273 || 9355
+|-
+| 121 || 63 || 76 || [[Uzanto:Kerio|Kerio]] || ne || 348 || 9171
+|-
+| 122 || 64 || 83 || [[Uzanto:Arbarulo|Arbarulo]] || ne || 310 || 9140
+|-
+| 123 || x || 236 || [[Uzanto:HRoestBot|HRoestBot]] || jes || 0 || 8967
+|-
+| 124 || x || 237 || [[Uzanto:AvicBot|AvicBot]] || jes || 0 || 8793
+|-
+| 125 || x || 238 || [[Uzanto:PipepBot|PipepBot]] || jes || 0 || 8343
+|-
+| 126 || x || 239 || [[Uzanto:Aibot|Aibot]] || jes || 0 || 8295
+|-
+| 127 || 65 || 85 || [[Uzanto:Blahma|Blahma]] || ne || 292 || 8189
+|-
+| 128 || 66 || 57 || [[Uzanto:Tonyo|Tonyo]] || ne || 501 || 8177
+|-
+| 129 || x || 240 || [[Uzanto:CarsracBot|CarsracBot]] || jes || 0 || 8169
+|-
+| 130 || x || 241 || [[Uzanto:Chlewbot|Chlewbot]] || jes || 0 || 8164
+|-
+| 131 || 67 || 135 || [[Uzanto:Salatonbv|Salatonbv]] || ne || 90 || 8144
+|-
+| 132 || 68 || 70 || [[Uzanto:Kanadano|Kanadano]] || ne || 423 || 8131
+|-
+| 133 || 69 || 101 || [[Uzanto:Pangea|Pangea]] || ne || 191 || 8119
+|-
+| 134 || x || 242 || [[Uzanto:Robbot|Robbot]] || jes || 0 || 8105
+|-
+| 135 || x || 243 || [[Uzanto:DirlBot|DirlBot]] || jes || 0 || 7837
+|-
+| 136 || 70 || 69 || [[Uzanto:Zuazua|Zuazua]] || ne || 425 || 7778
+|-
+| 137 || x || 244 || [[Uzanto:Rubinbot|Rubinbot]] || jes || 0 || 7763
+|-
+| 138 || 71 || 133 || [[Uzanto:Marek Mazurkiewicz|Marek Mazurkiewicz]] || ne || 100 || 7753
+|-
+| 139 || 72 || 32 || [[Uzanto:Unukorno|Unukorno]] || ne || 1441 || 7711
+|-
+| 140 || 73 || 112 || [[Uzanto:Super nabla|Super nabla]] || ne || 150 || 7486
+|-
+| 141 || 74 || 44 || [[Uzanto:Haruo|Haruo]] || ne || 883 || 7289
+|-
+| 142 || 75 || 245 || [[Uzanto:Quistnix|Quistnix]] || ne || 0 || 7222
+|-
+| 143 || 76 || 58 || [[Uzanto:Tirolischleioans|Tirolischleioans]] || ne || 488 || 7093
+|-
+| 144 || 77 || 96 || [[Uzanto:Internaciulo|Internaciulo]] || ne || 225 || 7058
+|-
+| 145 || x || 246 || [[Uzanto:Dinamik-bot|Dinamik-bot]] || jes || 0 || 6979
+|-
+| 146 || 78 || 56 || [[Uzanto:Baba79|Baba79]] || ne || 544 || 6961
+|-
+| 147 || 79 || 62 || [[Uzanto:Eliott|Eliott]] || ne || 470 || 6955
+|-
+| 148 || 80 || 105 || [[Uzanto:Fabio Bettani|Fabio Bettani]] || ne || 182 || 6950
+|-
+| 149 || 81 || 51 || [[Uzanto:Umberto|Umberto]] || ne || 633 || 6946
+|-
+| 150 || x || 247 || [[Uzanto:Acebot|Acebot]] || jes || 0 || 6892
+|-
+| 151 || 82 || 118 || [[Uzanto:Punktor|Punktor]] || ne || 140 || 6784
+|-
+| 152 || x || 248 || [[Uzanto:SassoBot|SassoBot]] || jes || 0 || 6745
+|-
+| 153 || 83 || 126 || [[Uzanto:Le Hibou|Le Hibou]] || ne || 118 || 6734
+|-
+| 154 || x || 249 || [[Uzanto:WikiDreamer Bot|WikiDreamer Bot]] || jes || 0 || 6641
+|-
+| 155 || x || 250 || [[Uzanto:Obersachsebot|Obersachsebot]] || jes || 0 || 6545
+|-
+| 156 || x || 251 || [[Uzanto:AvocatoBot|AvocatoBot]] || jes || 0 || 6513
+|-
+| 157 || x || 252 || [[Uzanto:ButkoBot|ButkoBot]] || jes || 0 || 6430
+|-
+| 158 || 84 || 59 || [[Uzanto:Amikeco|Amikeco]] || ne || 486 || 6427
+|-
+| 159 || x || 253 || [[Uzanto:OctraBot|OctraBot]] || jes || 0 || 6414
+|-
+| 160 || 85 || 72 || [[Uzanto:P.Fiŝo|P.Fiŝo]] || ne || 383 || 6355
+|-
+| 161 || 86 || 171 || [[Uzanto:LilyKitty|LilyKitty]] || ne || 6 || 6238
+|-
+| 162 || 87 || 35 || [[Uzanto:HaleBopp|HaleBopp]] || ne || 1197 || 6224
+|-
+| 163 || x || 254 || [[Uzanto:Vagobot|Vagobot]] || jes || 0 || 6169
+|-
+| 164 || x || 255 || [[Uzanto:Broadbot|Broadbot]] || jes || 0 || 5922
+|-
+| 165 || x || 256 || [[Uzanto:Zwobot|Zwobot]] || jes || 0 || 5873
+|-
+| 166 || x || 257 || [[Uzanto:BOTarate|BOTarate]] || jes || 0 || 5774
+|-
+| 167 || x || 258 || [[Uzanto:MediaWiki message delivery|MediaWiki message delivery]] || jes || 0 || 5769
+|-
+| 168 || 88 || 77 || [[Uzanto:Goren|Goren]] || ne || 340 || 5712
+|-
+| 169 || 89 || 80 || [[Uzanto:Dario Aralezo|Dario Aralezo]] || ne || 325 || 5607
+|-
+| 170 || x || 259 || [[Uzanto:BodhisattvaBot|BodhisattvaBot]] || jes || 0 || 5541
+|-
+| 171 || 90 || 63 || [[Uzanto:Yvesn|Yvesn]] || ne || 457 || 5481
+|-
+| 172 || 91 || 139 || [[Uzanto:NMaia|NMaia]] || ne || 84 || 5476
+|-
+| 173 || 92 || 18 || [[Uzanto:Conrado|Conrado]] || ne || 3989 || 5433
+|-
+| 174 || 93 || 25 || [[Uzanto:Paul~eowiki|Paul~eowiki]] || ne || 1930 || 5406
+|-
+| 175 || 94 || 106 || [[Uzanto:Osteologia|Osteologia]] || ne || 179 || 5398
+|-
+| 176 || 95 || 30 || [[Uzanto:Wolfgang Bohr|Wolfgang Bohr]] || ne || 1615 || 5366
+|-
+| 177 || x || 260 || [[Uzanto:ArZ.Bot|ArZ.Bot]] || jes || 0 || 5292
+|-
+| 178 || 96 || 119 || [[Uzanto:Gamliel Fishkin|Gamliel Fishkin]] || ne || 135 || 5281
+|-
+| 179 || x || 261 || [[Uzanto:タチコマ robot|タチコマ robot]] || jes || 0 || 5267
+|-
+| 180 || x || 262 || [[Uzanto:DSisyphBot|DSisyphBot]] || jes || 0 || 5189
+|-
+| 181 || 97 || 158 || [[Uzanto:לערי ריינהארט|לערי ריינהארט]] || ne || 31 || 5189
+|-
+| 182 || 98 || 140 || [[Uzanto:Michipedian|Michipedian]] || ne || 80 || 5178
+|-
+| 183 || x || 263 || [[Uzanto:Chobot|Chobot]] || jes || 0 || 5065
+|-
+| 184 || 99 || 98 || [[Uzanto:Umbert'|Umbert']] || ne || 201 || 4973
+|-
+| 185 || 100 || 175 || [[Uzanto:RBT|RBT]] || ne || 1 || 4934
+|-
+| 186 || x || 264 || [[Uzanto:Darkicebot|Darkicebot]] || jes || 0 || 4887
+|-
+| 187 || x || 265 || [[Uzanto:KLBot2|KLBot2]] || jes || 0 || 4512
+|-
+| 188 || 101 || 128 || [[Uzanto:Xian-eo|Xian-eo]] || ne || 109 || 4434
+|-
+| 189 || x || 266 || [[Uzanto:Rezabot|Rezabot]] || jes || 0 || 4432
+|-
+| 190 || 102 || 23 || [[Uzanto:Esperantst|Esperantst]] || ne || 2596 || 4385
+|-
+| 191 || 103 || 64 || [[Uzanto:Zetey2|Zetey2]] || ne || 454 || 4274
+|-
+| 192 || 104 || 176 || [[Uzanto:Maximkaaa|Maximkaaa]] || ne || 1 || 4213
+|-
+| 193 || 105 || 47 || [[Uzanto:Biciklanto|Biciklanto]] || ne || 832 || 4160
+|-
+| 194 || x || 267 || [[Uzanto:JordiBot|JordiBot]] || jes || 0 || 4134
+|-
+| 195 || 106 || 163 || [[Uzanto:Televido|Televido]] || ne || 24 || 4076
+|-
+| 196 || x || 268 || [[Uzanto:Sz-iwbot|Sz-iwbot]] || jes || 0 || 3986
+|-
+| 197 || 107 || 60 || [[Uzanto:JaviRamosLab|JaviRamosLab]] || ne || 486 || 3926
+|-
+| 198 || 108 || 99 || [[Uzanto:Hans Eo|Hans Eo]] || ne || 199 || 3873
+|-
+| 199 || 109 || 123 || [[Uzanto:Oryanw|Oryanw]] || ne || 124 || 3864
+|-
+| 200 || 110 || 269 || [[Uzanto:Purbo T|Purbo T]] || ne || 0 || 3857
+|-
+| 201 || 111 || 177 || [[Uzanto:Vargenau|Vargenau]] || ne || 1 || 3732
+|-
+| 202 || 112 || 141 || [[Uzanto:Jujijo|Jujijo]] || ne || 79 || 3721
+|-
+| 203 || 113 || 102 || [[Uzanto:Bab|Bab]] || ne || 191 || 3680
+|-
+| 204 || x || 270 || [[Uzanto:JagRoBot|JagRoBot]] || jes || 0 || 3631
+|-
+| 205 || x || 271 || [[Uzanto:CocuBot|CocuBot]] || jes || 0 || 3586
+|-
+| 206 || x || 272 || [[Uzanto:HerculeBot|HerculeBot]] || jes || 0 || 3585
+|-
+| 207 || 114 || 165 || [[Uzanto:Kwamikagami|Kwamikagami]] || ne || 13 || 3555
+|-
+| 208 || 115 || 173 || [[Uzanto:Dotyoyo|Dotyoyo]] || ne || 2 || 3547
+|-
+| 209 || 116 || 49 || [[Uzanto:Cayley|Cayley]] || ne || 706 || 3444
+|-
+| 210 || x || 273 || [[Uzanto:SpBot|SpBot]] || jes || 0 || 3440
+|-
+| 211 || x || 274 || [[Uzanto:Almabot|Almabot]] || jes || 0 || 3435
+|-
+| 212 || 117 || 45 || [[Uzanto:Voboda|Voboda]] || ne || 849 || 3434
+|-
+| 213 || x || 275 || [[Uzanto:Mjbmrbot|Mjbmrbot]] || jes || 0 || 3420
+|-
+| 214 || 118 || 127 || [[Uzanto:Wierzbowski|Wierzbowski]] || ne || 115 || 3409
+|-
+| 215 || 119 || 66 || [[Uzanto:Ryoho|Ryoho]] || ne || 439 || 3390
+|-
+| 216 || 120 || 81 || [[Uzanto:UNiesert|UNiesert]] || ne || 314 || 3371
+|-
+| 217 || 121 || 276 || [[Uzanto:ListeriaBot|ListeriaBot]] || ne || 0 || 3348
+|-
+| 218 || 122 || 129 || [[Uzanto:Fiskot|Fiskot]] || ne || 108 || 3337
+|-
+| 219 || 123 || 75 || [[Uzanto:Sergio|Sergio]] || ne || 349 || 3296
+|-
+| 220 || 124 || 153 || [[Uzanto:Lu Wunsch-Rolshoven|Lu Wunsch-Rolshoven]] || ne || 49 || 3277
+|-
+| 221 || x || 277 || [[Uzanto:JhsBot|JhsBot]] || jes || 0 || 3276
+|-
+| 222 || 125 || 91 || [[Uzanto:Chuck SMITH|Chuck SMITH]] || ne || 269 || 3245
+|-
+| 223 || 126 || 278 || [[Uzanto:Ternera|Ternera]] || ne || 0 || 3239
+|-
+| 224 || 127 || 73 || [[Uzanto:Ulrich Matthias|Ulrich Matthias]] || ne || 363 || 3207
+|-
+| 225 || 128 || 136 || [[Uzanto:Eric.Coffinet|Eric.Coffinet]] || ne || 88 || 3201
+|-
+| 226 || 129 || 82 || [[Uzanto:Chabi|Chabi]] || ne || 313 || 3188
+|-
+| 227 || 130 || 279 || [[Uzanto:Ziv|Ziv]] || ne || 0 || 3183
+|-
+| 228 || 131 || 157 || [[Uzanto:Vikiano|Vikiano]] || ne || 33 || 3168
+|-
+| 229 || x || 280 || [[Uzanto:DorganBot|DorganBot]] || jes || 0 || 3145
+|-
+| 230 || 132 || 93 || [[Uzanto:Lohengrin|Lohengrin]] || ne || 262 || 3108
+|-
+| 231 || 133 || 100 || [[Uzanto:NoKo|NoKo]] || ne || 197 || 3079
+|-
+| 232 || 134 || 37 || [[Uzanto:Mutichou|Mutichou]] || ne || 1129 || 3063
+|-
+| 233 || 135 || 161 || [[Uzanto:Surfo|Surfo]] || ne || 27 || 3055
+|-
+| 234 || 136 || 65 || [[Uzanto:JaKoRa|JaKoRa]] || ne || 451 || 3045
+|-
+| 235 || x || 281 || [[Uzanto:TuvicBot|TuvicBot]] || jes || 0 || 3034
+|-
+| 236 || x || 282 || [[Uzanto:BenzolBot|BenzolBot]] || jes || 0 || 3028
+|-
+| 237 || 137 || 115 || [[Uzanto:Lingvano|Lingvano]] || ne || 145 || 3026
+|-
+| 238 || x || 283 || [[Uzanto:Nallimbot|Nallimbot]] || jes || 0 || 3016
+|-
+| 239 || x || 284 || [[Uzanto:Movses-bot|Movses-bot]] || jes || 0 || 3009
+|-
+| 240 || 138 || 87 || [[Uzanto:Rei Momo|Rei Momo]] || ne || 281 || 3007
+|-
+| 241 || 139 || 285 || [[Uzanto:Gerakibot|Gerakibot]] || ne || 0 || 2986
+|-
+| 242 || 140 || 132 || [[Uzanto:Albrecht~eowiki|Albrecht~eowiki]] || ne || 103 || 2967
+|-
+| 243 || 141 || 109 || [[Uzanto:Nosmetana|Nosmetana]] || ne || 163 || 2952
+|-
+| 244 || 142 || 74 || [[Uzanto:Razilklingo|Razilklingo]] || ne || 355 || 2939
+|-
+| 245 || 143 || 122 || [[Uzanto:Alzinous|Alzinous]] || ne || 125 || 2902
+|-
+| 246 || 144 || 71 || [[Uzanto:Nick~eowiki|Nick~eowiki]] || ne || 414 || 2860
+|-
+| 247 || 145 || 67 || [[Uzanto:Stefano KALB|Stefano KALB]] || ne || 428 || 2825
+|-
+| 248 || 146 || 172 || [[Uzanto:Reclus|Reclus]] || ne || 4 || 2811
+|-
+| 249 || 147 || 103 || [[Uzanto:Miropiro|Miropiro]] || ne || 189 || 2808
+|-
+| 250 || 148 || 94 || [[Uzanto:Helga Schneider|Helga Schneider]] || ne || 243 || 2792
+|-
+| 251 || 149 || 107 || [[Uzanto:Jorge CAMACHO|Jorge CAMACHO]] || ne || 179 || 2786
+|-
+| 252 || x || 286 || [[Uzanto:Bot-Schafter|Bot-Schafter]] || jes || 0 || 2776
+|-
+| 253 || 150 || 108 || [[Uzanto:Ziko|Ziko]] || ne || 179 || 2775
+|-
+| 254 || x || 287 || [[Uzanto:RobotQuistnix|RobotQuistnix]] || jes || 0 || 2752
+|-
+| 255 || 151 || 46 || [[Uzanto:Nenoniel|Nenoniel]] || ne || 837 || 2737
+|-
+| 256 || 152 || 38 || [[Uzanto:Alois|Alois]] || ne || 1014 || 2735
+|-
+| 257 || 153 || 156 || [[Uzanto:Alfredo VAGNER|Alfredo VAGNER]] || ne || 39 || 2696
+|-
+| 258 || 154 || 151 || [[Uzanto:Alaudo|Alaudo]] || ne || 56 || 2680
+|-
+| 259 || 155 || 111 || [[Uzanto:Fernando Maia Jr.|Fernando Maia Jr.]] || ne || 151 || 2675
+|-
+| 260 || x || 288 || [[Uzanto:Muro Bot|Muro Bot]] || jes || 0 || 2671
+|-
+| 261 || 156 || 92 || [[Uzanto:Mevo|Mevo]] || ne || 267 || 2642
+|-
+| 262 || 157 || 79 || [[Uzanto:Walber|Walber]] || ne || 326 || 2637
+|-
+| 263 || x || 289 || [[Uzanto:MondalorBot|MondalorBot]] || jes || 0 || 2619
+|-
+| 264 || 158 || 84 || [[Uzanto:Ismo|Ismo]] || ne || 308 || 2607
+|-
+| 265 || 159 || 160 || [[Uzanto:AVRS|AVRS]] || ne || 28 || 2603
+|-
+| 266 || x || 290 || [[Uzanto:YonaBot|YonaBot]] || jes || 0 || 2602
+|-
+| 267 || 160 || 116 || [[Uzanto:Hans|Hans]] || ne || 145 || 2600
+|-
+| 268 || 161 || 61 || [[Uzanto:Lun Vulp|Lun Vulp]] || ne || 484 || 2591
+|-
+| 269 || x || 291 || [[Uzanto:GhalyBot|GhalyBot]] || jes || 0 || 2580
+|-
+| 270 || 162 || 29 || [[Uzanto:M-30722|M-30722]] || ne || 1670 || 2564
+|-
+| 271 || 163 || 168 || [[Uzanto:Petrus Adamus|Petrus Adamus]] || ne || 11 || 2563
+|-
+| 272 || x || 292 || [[Uzanto:Hashar|Hashar]] || jes || 0 || 2528
+|-
+| 273 || 164 || 137 || [[Uzanto:Rdelre|Rdelre]] || ne || 88 || 2511
+|-
+| 274 || 165 || 162 || [[Uzanto:Schuetzm|Schuetzm]] || ne || 26 || 2495
+|-
+| 275 || 166 || 293 || [[Uzanto:Siebrand|Siebrand]] || ne || 0 || 2479
+|-
+| 276 || 167 || 86 || [[Uzanto:Pavla Dvořáková|Pavla Dvořáková]] || ne || 291 || 2425
+|-
+| 277 || 168 || 149 || [[Uzanto:Flugkapitano|Flugkapitano]] || ne || 65 || 2424
+|-
+| 278 || x || 294 || [[Uzanto:JYBot|JYBot]] || jes || 0 || 2413
+|-
+| 279 || 169 || 295 || [[Uzanto:Rotlink|Rotlink]] || ne || 0 || 2403
+|-
+| 280 || 170 || 120 || [[Uzanto:Frglz|Frglz]] || ne || 134 || 2392
+|-
+| 281 || x || 296 || [[Uzanto:GangleriBot|GangleriBot]] || jes || 0 || 2385
+|-
+| 282 || 171 || 142 || [[Uzanto:Aleks Andre|Aleks Andre]] || ne || 79 || 2362
+|-
+| 283 || 172 || 297 || [[Uzanto:Bgvr|Bgvr]] || ne || 0 || 2341
+|-
+| 284 || 173 || 298 || [[Uzanto:Εὐθυμένης|Εὐθυμένης]] || ne || 0 || 2312
+|-
+| 285 || 174 || 154 || [[Uzanto:Tokfo|Tokfo]] || ne || 45 || 2290
+|-
+| 286 || 175 || 299 || [[Uzanto:Phe|Phe]] || ne || 0 || 2275
+|-
+| 287 || 176 || 124 || [[Uzanto:Jan sewi|Jan sewi]] || ne || 122 || 2270
+|-
+| 288 || 177 || 125 || [[Uzanto:Illuminatus|Illuminatus]] || ne || 122 || 2226
+|-
+| 289 || x || 300 || [[Uzanto:BOTijo|BOTijo]] || jes || 0 || 2190
+|-
+| 290 || 178 || 164 || [[Uzanto:Boivie|Boivie]] || ne || 16 || 2188
+|-
+| 291 || 179 || 33 || [[Uzanto:Ludovica1|Ludovica1]] || ne || 1291 || 2163
+|-
+| 292 || 180 || 152 || [[Uzanto:Remux|Remux]] || ne || 52 || 2161
+|-
+| 293 || 181 || 147 || [[Uzanto:)|)]] || ne || 67 || 2110
+|-
+| 294 || 182 || 166 || [[Uzanto:D.M. from Ukraine|D.M. from Ukraine]] || ne || 12 || 2067
+|-
+| 295 || 183 || 145 || [[Uzanto:TFCforever|TFCforever]] || ne || 71 || 2066
+|-
+| 296 || 184 || 121 || [[Uzanto:Araneo|Araneo]] || ne || 130 || 2061
+|-
+| 297 || 185 || 150 || [[Uzanto:Verdlanco|Verdlanco]] || ne || 57 || 2044
+|-
+| 298 || 186 || 143 || [[Uzanto:Koracio|Koracio]] || ne || 78 || 2009
+|-
+| 299 || 187 || 48 || [[Uzanto:Josef Hron|Josef Hron]] || ne || 823 || 1991
+|-
+| 300 || 188 || 113 || [[Uzanto:Votoček|Votoček]] || ne || 150 || 1981
+|}
+
+Roboto: jes = bot/flowbot-grupo, Kategorio:Vikipedio:Robotoj, Kategorio:Ne plu aktivaj robotoj aŭ Meta:Category:Bot accounts; ne = neniu el tiuj markiloj.
+# (laŭ kreitaj artikoloj) ordigas la 300 uzantojn laŭ kreitaj artikoloj, poste laŭ redaktoj kaj uzantonomo.
+x en # (sen robotoj) = roboto; x en kreitaj artikoloj = ĝusta XTools-valoro mankas.
